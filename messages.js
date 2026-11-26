@@ -20,9 +20,9 @@ window.ADVENT_CONFIG = {
 
   doors: {
     1: {
-      title: "Guten Morgen, mein Schatz",
+      title: "Guten Morgen, mein Goldschatz",
       message:
-        "Guten Morgen, mein Lieblingsmensch. Der Dezember beginnt – und mein schönstes Geschenk liegt jeden Morgen neben mir. Ich liebe dich."
+        "Guten Morgen, mein Lieblingsmensch. Der Dezember beginnt – und mein schönstes Geschenk bist Du! Te amo mi todo :) \n\n Gutschein: Fußmassage heute Abend!"
     },
     2: {
       title: "Guten Morgen, meine Liebe",
