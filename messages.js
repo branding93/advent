@@ -1,143 +1,143 @@
 /**
  * Konfiguration für den Adventskalender
  * -------------------------------------
- * Hier kannst du den Titel, das Jahr, die Reihenfolge der Türen
- * sowie alle 24 Nachrichten ganz einfach anpassen.
+ * Hier kannst du Titel, Jahr, Reihenfolge und alle 24 Guten-Morgen-Nachrichten
+ * für deine Ehefrau ganz einfach anpassen.
  *
  * Tipps zum Bearbeiten:
  * - Behalte die Anführungszeichen ("...") und Kommas am Zeilenende bei.
- * - Für einen Absatz innerhalb einer Nachricht nutze \n\n (oder Backticks `...`).
- * - Das Feld `title` pro Tür ist optional und kann weggelassen oder leer gelassen werden.
+ * - Für einen Absatz innerhalb einer Nachricht nutze \n\n.
+ * - Das Feld `title` pro Tür ist optional.
  */
 
 window.ADVENT_CONFIG = {
   year: 2026,
-  title: "Adventskalender 2026",
-  subtitle: "24 kleine Momente bis Weihnachten",
-  // false = Türen 1 bis 24 der Reihe nach
-  // true  = fest gemischte Reihenfolge wie bei einem klassischen Adventskalender
-  shuffleDoors: false,
+  title: "Für dich im Advent",
+  subtitle: "24 Guten-Morgen-Grüße voller Liebe",
+  // true  = fest gemischte Reihenfolge im Tannenbaum (zum Suchen)
+  // false = Türen 1 bis 24 der Reihe nach von oben nach unten
+  shuffleDoors: true,
 
   doors: {
     1: {
-      title: "Willkommen im Dezember",
+      title: "Guten Morgen, mein Schatz",
       message:
-        "Das erste Türchen ist offen – die schönste Zeit des Jahres beginnt.\n\nNimm dir heute bewusst fünf ruhige Minuten, atme tief durch und freu dich auf alles, was die nächsten Wochen bringen."
+        "Guten Morgen, mein Lieblingsmensch. Der Dezember beginnt – und mein schönstes Geschenk liegt jeden Morgen neben mir. Ich liebe dich."
     },
     2: {
-      title: "Kleine Wärme",
+      title: "Guten Morgen, meine Liebe",
       message:
-        "Mach dir heute dein liebstes Heißgetränk, leg das Handy kurz beiseite und genieße den ersten Schluck ganz in Ruhe."
+        "Guten Morgen! Ich hoffe, dein Tag startet genauso warm und sanft wie dein Lächeln. Denk heute kurz daran, wie sehr ich dich schätze."
     },
     3: {
-      title: "Ein Gedanke für heute",
+      title: "Guten Morgen, Herzblatt",
       message:
-        "Nicht jeder Tag muss besonders groß sein – oft sind es die leisen Augenblicke zwischendurch, an die wir uns am liebsten erinnern."
+        "Guten Morgen, meine wundervolle Frau. Egal wie voll der Tag wird: Am Ende gehören wir zwei wieder zusammen auf die Couch."
     },
     4: {
-      title: "Licht im Winter",
+      title: "Guten Morgen im Winter",
       message:
-        "Zünde heute Abend eine Kerze an oder mach dir ein warmes Licht an. Draußen wird es früh dunkel, drinnen darf es umso gemütlicher sein."
+        "Guten Morgen, mein Schatz. Draußen ist es kalt, aber mit dir an meiner Seite fühlt sich selbst der graueste Morgen nach Zuhause an."
     },
     5: {
-      title: "Vorfreude auf Nikolaus",
+      title: "Guten Morgen, Sonnenschein",
       message:
-        "Stiefel schon geputzt? Manchmal lohnt es sich, die kleinen Rituale aus der Kindheit einfach beizubehalten."
+        "Guten Morgen! Nur noch einmal schlafen bis Nikolaus – aber eigentlich verwöhnt mich das Leben schon jeden einzelnen Tag mit dir."
     },
     6: {
-      title: "Frohen Nikolaus!",
+      title: "Guten Morgen zum Nikolaus",
       message:
-        "Ich wünsche dir einen wunderbaren Nikolaustag mit einer kleinen Portion Süßem, warmen Gedanken und einem Lächeln im Gesicht."
+        "Guten Morgen und frohen Nikolaus, meine Liebe. Du bist süßer als jede Schokolade und machst mein Leben jeden Tag reicher."
     },
     7: {
-      title: "Lieblingsmelodie",
+      title: "Guten Morgen, mein Glück",
       message:
-        "Hör heute ein Lied, das dich sofort gut gelaunt macht – egal ob Weihnachtsklassiker oder dein ganz persönlicher Lieblingssong."
+        "Guten Morgen, mein Schatz. Ich bin so dankbar, dass ich dieses Leben mit dir teilen darf. Hab heute einen richtig schönen Tag!"
     },
     8: {
-      title: "Danke sagen",
+      title: "Guten Morgen, du Schöne",
       message:
-        "Schreib heute einem Menschen, an den du schon länger gedacht hast, einfach eine kurze Nachricht. Kleine Grüße bewirken oft mehr, als man ahnt."
+        "Guten Morgen! Selbst verschlafen bist du für mich der schönste Mensch der Welt. Starte ganz entspannt in deinen Tag."
     },
     9: {
-      title: "Frische Winterluft",
+      title: "Guten Morgen, meine Frau",
       message:
-        "Ein kurzer Spaziergang an der klaren Luft wirkt Wunder für den Kopf. Schau dabei einmal nach oben in die beleuchteten Fenster."
+        "Guten Morgen, mein Herz. Ich schicke dir eine feste Umarmung für die Hosentasche – hol sie dir heute jederzeit raus, wenn du sie brauchst."
     },
     10: {
-      title: "Halbzeit-Gefühl rückt näher",
+      title: "Guten Morgen, Lieblingsmensch",
       message:
-        "Zehn Türchen sind schon geschafft. Gönn dir heute etwas, das du sonst immer auf „irgendwann“ verschiebst."
+        "Guten Morgen! Schon zehn Türchen geöffnet – und ich freue mich immer noch jeden Morgen aufs Neue, dass ich mit dir aufwachen darf."
     },
     11: {
-      title: "Kleiner Rückblick",
+      title: "Guten Morgen, mein Zuhause",
       message:
-        "Woran aus diesem Jahr erinnerst du dich heute besonders gern? Halt diesen Moment kurz fest – er gehört zu deinen guten Geschichten."
+        "Guten Morgen, meine Liebe. Bei dir kann ich einfach ich selbst sein – danke für deine Wärme, deine Geduld und dein großes Herz."
     },
     12: {
-      title: "Halbzeit im Advent",
+      title: "Guten Morgen zur Halbzeit",
       message:
-        "Zwölf Tage liegen hinter uns, zwölf noch vor uns. Perfekter Zeitpunkt, um das Tempo für einen Abend bewusst herauszunehmen."
+        "Guten Morgen, mein Schatz. Halbzeit im Advent! Lass dich heute nicht stressen – ich bin heute Abend für dich da."
     },
     13: {
-      title: "Gemütlichkeit pur",
+      title: "Guten Morgen, Seelenmensch",
       message:
-        "Warme Socken, eine Decke und null Verpflichtungen für heute Abend – manchmal ist genau das der beste Plan."
+        "Guten Morgen! Falls dich heute jemand fragt, wer hier der wunderbarste Mensch im Raum ist: Du bist es. Immer."
     },
     14: {
-      title: "Sternenklare Wünsche",
+      title: "Guten Morgen, meine Liebe",
       message:
-        "Wenn du dir für das kommende Jahr eine einzige kleine Sache wünschen dürftest, die deinen Alltag schöner macht: Was wäre es?"
+        "Guten Morgen, mein Schatz. Dein Lachen ist mein liebstes Geräusch – ich hoffe, du hast heute ganz viele Gründe zum Lächeln."
     },
     15: {
-      title: "Duft nach Winter",
+      title: "Guten Morgen, Herzensmensch",
       message:
-        "Zimt, Orange, Tannennadeln oder frisch gebackene Plätzchen – welcher Duft bedeutet für dich sofort Weihnachten?"
+        "Guten Morgen! Nimm dir heute einen kurzen Moment nur für dich und genieß deinen Kaffee oder Tee in Ruhe. Du verdienst das Allerbeste."
     },
     16: {
-      title: "Einfach mal lachen",
+      title: "Guten Morgen, mein Stern",
       message:
-        "Such dir heute etwas heraus, worüber du richtig herzhaft lachen kannst. Humor ist der beste Mantel gegen graue Wintertage."
+        "Guten Morgen, meine wundervolle Frau. Danke für all die kleinen Dinge, die du jeden Tag tust – ich sehe sie und ich liebe dich dafür."
     },
     17: {
-      title: "Nur noch eine Woche",
+      title: "Guten Morgen, mein Schatz",
       message:
-        "In sieben Tagen ist schon Heiligabend! Lass dich vom Trubel nicht anstecken – es muss nicht perfekt sein, um schön zu sein."
+        "Guten Morgen! In einer Woche ist Weihnachten, und mein größter Wunsch ist längst erfüllt: Hand in Hand mit dir durchs Leben zu gehen."
     },
     18: {
-      title: "Ein Kompliment für dich",
+      title: "Guten Morgen, meine Liebste",
       message:
-        "Du meisterst so viel im Alltag, was oft selbstverständlich wirkt. Heute darfst du einfach mal stolz auf dich sein."
+        "Guten Morgen! Ich wollte dir heute einfach nur sagen: Du machst mich jeden Tag ein bisschen glücklicher. Ich bin so stolz auf dich."
     },
     19: {
-      title: "Zeit zum Träumen",
+      title: "Guten Morgen, mein Herz",
       message:
-        "Nimm dir heute Abend ein paar Minuten ohne Bildschirm und lass die Gedanken einfach wandern."
+        "Guten Morgen, mein Schatz. Egal was heute ansteht – wir schaffen alles gemeinsam. Ich halte dir immer den Rücken frei."
     },
     20: {
-      title: "Kleines Glück teilen",
+      title: "Guten Morgen, du Wunderbare",
       message:
-        "Ein freundliches Lächeln an der Kasse oder ein liebes Wort zwischendurch kostet nichts und macht gleich zwei Tage heller."
+        "Guten Morgen! Ein Kuss für deine Stirn, ein Lächeln für deinen Tag und mein ganzes Herz – für immer für dich."
     },
     21: {
-      title: "Wintersonnenwende",
+      title: "Guten Morgen am kürzesten Tag",
       message:
-        "Heute ist der kürzeste Tag des Jahres – ab morgen wird es jeden Tag wieder ein kleines Stückchen heller."
+        "Guten Morgen, meine Liebe. Heute ist der kürzeste Tag des Jahres – aber du bringst sowieso an jedem einzelnen Tag Licht in mein Leben."
     },
     22: {
-      title: "Endspurt mit Ruhe",
+      title: "Guten Morgen, mein Ruhepol",
       message:
-        "Streich heute ganz bewusst eine unwichtige Aufgabe von deiner Liste. Zeit für dich selbst steht ganz oben."
+        "Guten Morgen, mein Schatz. Atme heute tief durch und lass die Vorweihnachtsruhe einziehen. Ich freue mich jetzt schon auf heute Abend mit dir."
     },
     23: {
-      title: "Morgen ist es so weit",
+      title: "Guten Morgen, fast Weihnachten",
       message:
-        "Nur noch einmal schlafen! Genieß die besondere Ruhe dieses Abends kurz vor den Feiertagen."
+        "Guten Morgen, meine Liebste. Morgen ist es so weit! Danke, dass jeder Tag mit dir sich ein kleines bisschen nach Festtag anfühlt."
     },
     24: {
-      title: "Frohe Weihnachten!",
+      title: "Guten Morgen & Frohe Weihnachten",
       message:
-        "Das letzte Türchen ist geöffnet.\n\nIch wünsche dir von Herzen wunderschöne, friedliche und liebevolle Weihnachten – mit warmen Momenten, guten Gesprächen und allem, was dir guttut."
+        "Guten Morgen, meine wundervolle Ehefrau.\n\nFrohe Weihnachten! Du bist mein größtes Glück, mein Zuhause und meine Liebe – heute, an Weihnachten und an jedem Morgen danach."
     }
   }
 };

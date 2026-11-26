@@ -1,11 +1,11 @@
 # Adventskalender 2026
 
-Eine leichtgewichtige, smartphone-optimierte Adventskalender-App als HTML-Datei mit separater Konfigurationsdatei (`messages.js`). Sie funktioniert sowohl direkt lokal im Browser (`file://`) als auch online über GitHub Pages.
+Eine leichtgewichtige, smartphone-optimierte Adventskalender-App in **Tannenbaum-Form** als HTML-Datei mit separater Konfigurationsdatei (`messages.js`). Sie funktioniert sowohl direkt lokal im Browser (`file://`) als auch online über GitHub Pages.
 
 ## Dateien
 
-- **`index.html`** – Vollständige App (Oberfläche, Design, Animationen, Datumslogik und Nachrichten-Ansicht).
-- **`messages.js`** – Separate Konfigurationsdatei für Titel, Jahr, Reihenfolge und alle 24 Nachrichten.
+- **`index.html`** – Vollständige App (Tannenbaum-Oberfläche mit 24 gemischten Türen, Design, Animationen, Datumslogik und Briefkarten-Ansicht).
+- **`messages.js`** – Separate Konfigurationsdatei für Titel, Jahr, Reihenfolge und alle 24 Guten-Morgen-Nachrichten.
 
 ## Nachrichten anpassen
 
@@ -14,13 +14,13 @@ Eine leichtgewichtige, smartphone-optimierte Adventskalender-App als HTML-Datei 
 ```js
 window.ADVENT_CONFIG = {
   year: 2026,
-  title: "Adventskalender 2026",
-  subtitle: "24 kleine Momente bis Weihnachten",
-  shuffleDoors: false, // true für gemischte Reihenfolge
+  title: "Für dich im Advent",
+  subtitle: "24 Guten-Morgen-Grüße voller Liebe",
+  shuffleDoors: true, // true = durchmischt zum Suchen, false = 1 bis 24 sortiert
   doors: {
     1: {
-      title: "Willkommen im Dezember", // optional
-      message: "Deine Nachricht für den 1. Dezember.\n\nZweiter Absatz."
+      title: "Guten Morgen, mein Schatz", // optional
+      message: "Deine Guten-Morgen-Nachricht für den 1. Dezember."
     }
     // ... 2 bis 24
   }

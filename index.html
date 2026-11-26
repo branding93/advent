@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="description" content="Ein festlicher, smartphone-optimierter Adventskalender mit 24 liebevollen Nachrichten für jeden Tag bis Weihnachten.">
+  <meta name="description" content="Ein liebevoller, smartphone-optimierter Adventskalender in Tannenbaum-Form mit 24 Guten-Morgen-Nachrichten bis Weihnachten.">
   <meta name="theme-color" content="#091714">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="Adventskalender">
-  <title>Adventskalender 2026</title>
+  <title>Für dich im Advent</title>
 
   <!-- Google Fonts mit eleganten System-Fallbacks für den Offline-Betrieb -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,23 +17,19 @@
 
   <style>
     :root {
-      /* Farbpalette: Nachtblau, tiefes Tannengrün, warmes Altgold & Pergament */
+      /* Farbpalette: Nachtblau, tiefes Tannengrün, warmes Holz, Altgold & Pergament */
       --bg-night: #081217;
       --bg-spruce-deep: #0b1c18;
-      --bg-spruce-mid: #112a24;
 
-      --door-locked-top: #112220;
-      --door-locked-bottom: #0c1817;
-      --door-ready-top: #17352c;
-      --door-ready-bottom: #102620;
-      --door-today-top: #1d4236;
-      --door-today-bottom: #132d25;
-      --door-interior-bg: #1e2a23;
+      --door-tree-top: #183a30;
+      --door-tree-bottom: #102720;
+      --door-trunk-top: #35241b;
+      --door-trunk-bottom: #231711;
 
       --gold-soft: #c9a66b;
       --gold-bright: #e9cb8f;
       --gold-pale: #f7e9cb;
-      --gold-hairline: rgba(217, 181, 115, 0.28);
+      --gold-hairline: rgba(217, 181, 115, 0.34);
       --gold-hairline-strong: rgba(233, 203, 143, 0.62);
 
       --cream-text: #f5ecdc;
@@ -49,10 +45,11 @@
       --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
       --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 
-      --radius-door: 14px;
+      --tree-gap: 7px;
+      --door-w: calc((min(100vw - 24px, 430px) - (4 * var(--tree-gap))) / 5);
+      --radius-door: 12px;
       --radius-modal: 22px;
-      --shadow-door: 0 10px 24px rgba(2, 8, 7, 0.42), inset 0 1px 0 rgba(247, 233, 203, 0.12);
-      --shadow-today: 0 12px 28px rgba(2, 8, 7, 0.48), 0 0 24px rgba(226, 184, 102, 0.16);
+      --shadow-door: 0 8px 20px rgba(2, 8, 7, 0.44), inset 0 1px 0 rgba(247, 233, 203, 0.14);
       --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
     }
 
@@ -73,8 +70,8 @@
       font-family: var(--font-sans);
       color: var(--cream-text);
       background:
-        radial-gradient(ellipse 85% 45% at 50% -5%, rgba(217, 174, 96, 0.14), transparent 65%),
-        radial-gradient(ellipse 90% 60% at 50% 30%, rgba(22, 58, 48, 0.55), transparent 72%),
+        radial-gradient(ellipse 80% 42% at 50% -4%, rgba(217, 174, 96, 0.14), transparent 65%),
+        radial-gradient(ellipse 90% 62% at 50% 44%, rgba(22, 60, 49, 0.52), transparent 72%),
         linear-gradient(175deg, var(--bg-spruce-deep) 0%, #091817 48%, var(--bg-night) 100%);
       background-attachment: fixed;
       overflow-x: hidden;
@@ -173,35 +170,15 @@
       position: relative;
       z-index: 2;
       width: 100%;
-      max-width: 560px;
+      max-width: 520px;
       margin: 0 auto;
-      padding: 26px 16px 40px;
+      padding: 22px 12px 38px;
     }
 
     /* Kopfbereich */
     .calendar-header {
       text-align: center;
-      margin-bottom: 24px;
-    }
-
-    .header-ornament {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      margin-bottom: 10px;
-      color: var(--gold-soft);
-      opacity: 0.9;
-    }
-
-    .header-ornament-line {
-      width: 34px;
-      height: 1px;
-      background: linear-gradient(90deg, transparent, rgba(217, 181, 115, 0.65));
-    }
-
-    .header-ornament-line--right {
-      background: linear-gradient(90deg, rgba(217, 181, 115, 0.65), transparent);
+      margin-bottom: 18px;
     }
 
     .calendar-title {
@@ -209,7 +186,7 @@
       font-family: var(--font-serif);
       font-variant-numeric: lining-nums;
       font-weight: 600;
-      font-size: clamp(2.15rem, 8.5vw, 3rem);
+      font-size: clamp(2rem, 8.2vw, 2.85rem);
       line-height: 1.06;
       letter-spacing: 0.015em;
       color: var(--cream-text);
@@ -217,9 +194,9 @@
     }
 
     .calendar-subtitle {
-      margin: 8px auto 0;
+      margin: 6px auto 0;
       max-width: 32ch;
-      font-size: 0.94rem;
+      font-size: 0.92rem;
       line-height: 1.45;
       color: var(--sage-muted);
       font-weight: 400;
@@ -227,17 +204,17 @@
 
     /* Status & Fortschritt */
     .status-block {
-      margin: 18px auto 0;
-      max-width: 280px;
+      margin: 14px auto 0;
+      max-width: 260px;
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 8px;
+      gap: 7px;
     }
 
     .status-text {
       margin: 0;
-      font-size: 0.84rem;
+      font-size: 0.82rem;
       font-weight: 500;
       letter-spacing: 0.02em;
       color: var(--gold-pale);
@@ -276,11 +253,63 @@
       text-align: center;
     }
 
-    /* 24-Türen-Raster: Mobile-First 3x8, ab Tablet 4x6 */
-    .doors-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 11px;
+    /* Tannenbaum-Layout */
+    .tree-section {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding-top: 2px;
+    }
+
+    /* Sanfter Tannenbaum-Lichtschein im Hintergrund */
+    .tree-section::before {
+      content: "";
+      position: absolute;
+      inset: 20px 6% 12px;
+      z-index: 0;
+      pointer-events: none;
+      background: radial-gradient(ellipse 68% 58% at 50% 52%, rgba(36, 94, 72, 0.24), transparent 72%);
+    }
+
+    /* Weihnachtsstern auf der Spitze */
+    .tree-star {
+      position: relative;
+      z-index: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 8px;
+      color: var(--gold-bright);
+      filter: drop-shadow(0 0 12px rgba(233, 203, 143, 0.48));
+    }
+
+    .doors-tree {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: var(--tree-gap);
+    }
+
+    .tree-row {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: var(--tree-gap);
+      width: 100%;
+    }
+
+    /* Klassische Tannen-Stufe zwischen oberer Krone und unteren Zweigen */
+    .tree-row--tier {
+      margin-top: 4px;
+    }
+
+    /* Baumstamm am Fuß des Tannenbaums */
+    .tree-row--trunk {
+      margin-top: 5px;
     }
 
     /* Einzelne Tür */
@@ -294,8 +323,9 @@
       color: inherit;
       cursor: pointer;
       position: relative;
-      width: 100%;
-      aspect-ratio: 1 / 1.08;
+      flex: 0 0 var(--door-w);
+      width: var(--door-w);
+      height: calc(var(--door-w) * 1.08);
       border-radius: var(--radius-door);
       user-select: none;
       -webkit-user-select: none;
@@ -305,11 +335,11 @@
 
     .door:focus-visible {
       outline: 2px solid var(--gold-bright);
-      outline-offset: 3px;
+      outline-offset: 2px;
     }
 
     .door:active {
-      transform: scale(0.97);
+      transform: scale(0.96);
     }
 
     .door-frame {
@@ -318,12 +348,12 @@
       width: 100%;
       height: 100%;
       border-radius: var(--radius-door);
-      perspective: 720px;
+      perspective: 640px;
       overflow: hidden;
       background:
-        radial-gradient(circle at 55% 42%, rgba(236, 194, 115, 0.24), rgba(20, 38, 32, 0.96) 72%);
-      border: 1px solid rgba(217, 181, 115, 0.22);
-      box-shadow: inset 0 2px 12px rgba(2, 8, 7, 0.7);
+        radial-gradient(circle at 55% 42%, rgba(236, 194, 115, 0.26), rgba(20, 38, 32, 0.96) 72%);
+      border: 1px solid rgba(217, 181, 115, 0.24);
+      box-shadow: inset 0 2px 10px rgba(2, 8, 7, 0.72);
     }
 
     /* Inneres der geöffneten Tür */
@@ -334,8 +364,8 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      gap: 5px;
-      padding: 10px 8px 10px 14px;
+      gap: 3px;
+      padding: 6px 4px 6px 10px;
       text-align: center;
       color: var(--gold-pale);
     }
@@ -343,14 +373,14 @@
     .door-interior-num {
       font-family: var(--font-serif);
       font-variant-numeric: lining-nums tabular-nums;
-      font-size: 1.6rem;
+      font-size: clamp(1.1rem, 4.4vw, 1.45rem);
       font-weight: 600;
       line-height: 1;
       color: var(--gold-bright);
     }
 
     .door-interior-hint {
-      font-size: 0.67rem;
+      font-size: 0.54rem;
       letter-spacing: 0.08em;
       text-transform: uppercase;
       color: rgba(245, 236, 220, 0.72);
@@ -369,6 +399,9 @@
       transform-origin: left center;
       transform: rotateY(0deg);
       backface-visibility: hidden;
+      background:
+        radial-gradient(circle at 30% 20%, rgba(233, 203, 143, 0.1), transparent 62%),
+        linear-gradient(155deg, var(--door-tree-top), var(--door-tree-bottom));
       transition:
         transform 540ms var(--ease-out-expo),
         filter 220ms ease,
@@ -376,12 +409,12 @@
       box-shadow: var(--shadow-door);
     }
 
-    /* Feiner innenliegender Goldrahmen auf dem Türblatt */
+    /* Feiner innenliegender Goldrahmen */
     .door-leaf::before {
       content: "";
       position: absolute;
-      inset: 6px;
-      border-radius: calc(var(--radius-door) - 6px);
+      inset: 4px;
+      border-radius: calc(var(--radius-door) - 4px);
       border: 1px solid var(--gold-hairline);
       pointer-events: none;
       transition: border-color 220ms ease;
@@ -391,147 +424,67 @@
     .door-leaf::after {
       content: "";
       position: absolute;
-      right: 11px;
+      right: 7px;
       top: 50%;
-      width: 5px;
-      height: 5px;
+      width: 4px;
+      height: 4px;
       border-radius: 50%;
       transform: translateY(-50%);
-      background: rgba(233, 203, 143, 0.42);
+      background: rgba(233, 203, 143, 0.55);
       box-shadow: 0 0 0 1px rgba(8, 18, 23, 0.45);
       pointer-events: none;
-      transition: background-color 220ms ease;
+    }
+
+    /* Stamm-Türchen in warmem Holzton */
+    .tree-row--trunk .door-leaf {
+      background:
+        radial-gradient(circle at 30% 20%, rgba(233, 203, 143, 0.1), transparent 62%),
+        linear-gradient(155deg, var(--door-trunk-top), var(--door-trunk-bottom));
+    }
+
+    .tree-row--trunk .door-leaf::before {
+      border-color: rgba(217, 181, 115, 0.28);
     }
 
     .door-number {
       font-family: var(--font-serif);
       font-variant-numeric: lining-nums tabular-nums;
-      font-size: clamp(2rem, 8.2vw, 2.55rem);
+      font-size: clamp(1.42rem, 5.8vw, 2.05rem);
       font-weight: 600;
       line-height: 1;
       letter-spacing: 0.01em;
+      color: var(--gold-pale);
       transition: color 220ms ease, transform 220ms ease;
     }
 
-    .door-meta {
-      position: absolute;
-      top: 10px;
-      right: 11px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      color: var(--gold-soft);
-    }
-
-    .door-badge {
-      position: absolute;
-      bottom: 9px;
-      left: 50%;
-      transform: translateX(-50%);
-      font-size: 0.62rem;
-      font-weight: 600;
-      letter-spacing: 0.09em;
-      text-transform: uppercase;
-      white-space: nowrap;
-      color: var(--gold-bright);
-    }
-
-    /* Zustand 1: Gesperrt (Zukunft) */
-    .door.is-locked .door-leaf {
-      background: linear-gradient(155deg, var(--door-locked-top), var(--door-locked-bottom));
-    }
-
-    .door.is-locked .door-leaf::before {
-      border-color: rgba(217, 181, 115, 0.14);
-    }
-
-    .door.is-locked .door-leaf::after {
-      background: rgba(217, 181, 115, 0.18);
-    }
-
-    .door.is-locked .door-number {
-      color: rgba(217, 198, 165, 0.48);
-    }
-
-    .door.is-locked .door-meta {
-      opacity: 0.46;
-    }
-
-    /* Zustand 2: Verfügbar (freigeschaltet, noch ungeöffnet) */
-    .door.is-available .door-leaf {
-      background:
-        radial-gradient(circle at 30% 20%, rgba(233, 203, 143, 0.12), transparent 60%),
-        linear-gradient(155deg, var(--door-ready-top), var(--door-ready-bottom));
-    }
-
-    .door.is-available .door-leaf::before {
-      border-color: rgba(233, 203, 143, 0.36);
-    }
-
-    .door.is-available .door-leaf::after {
-      background: var(--gold-bright);
-    }
-
-    .door.is-available .door-number {
-      color: var(--gold-pale);
-    }
-
-    /* Heutige Tür (dezent hervorgehoben) */
-    .door.is-today:not(.is-opened) .door-frame {
-      border-color: var(--gold-hairline-strong);
-      box-shadow: var(--shadow-today);
-    }
-
-    .door.is-today:not(.is-opened) .door-leaf {
-      background:
-        radial-gradient(circle at 50% 18%, rgba(242, 206, 134, 0.24), transparent 64%),
-        linear-gradient(155deg, var(--door-today-top), var(--door-today-bottom));
-    }
-
-    .door.is-today:not(.is-opened) .door-leaf::before {
-      border-color: rgba(242, 210, 145, 0.62);
-    }
-
-    .door.is-today:not(.is-opened) .door-number {
-      color: #fff6e3;
-    }
-
-    /* Heiligabend (Tür 24) bekommt eine besondere kleine Stern-Note */
-    .door.is-christmas:not(.is-locked) .door-leaf::before {
-      border-color: rgba(242, 210, 145, 0.52);
-    }
-
+    /* Heiligabend-Stern dezent auf Türchen 24 */
     .door-star-24 {
       position: absolute;
-      top: 10px;
-      left: 11px;
+      top: 6px;
+      left: 7px;
       color: var(--gold-bright);
-      opacity: 0.9;
+      opacity: 0.78;
     }
 
-    .door.is-locked .door-star-24 {
-      opacity: 0.38;
-    }
-
-    /* Zustand 3: Geöffnet */
+    /* Geöffnete Tür */
     .door.is-opened .door-frame {
-      border-color: rgba(233, 203, 143, 0.42);
+      border-color: rgba(233, 203, 143, 0.44);
     }
 
     .door.is-opened .door-leaf {
       transform: rotateY(-83deg);
       filter: brightness(0.72);
-      box-shadow: 6px 0 18px rgba(0, 0, 0, 0.55);
+      box-shadow: 6px 0 16px rgba(0, 0, 0, 0.55);
     }
 
     /* Hover-Effekt auf Desktop/Pointer-Geräten */
     @media (hover: hover) {
-      .door.is-available:hover .door-leaf {
-        filter: brightness(1.09);
+      .door:not(.is-opened):hover .door-leaf {
+        filter: brightness(1.1);
       }
 
-      .door.is-available:hover .door-number {
-        transform: scale(1.05);
+      .door:not(.is-opened):hover .door-number {
+        transform: scale(1.06);
       }
 
       .door.is-opened:hover .door-frame {
@@ -539,7 +492,7 @@
       }
     }
 
-    /* Kurze Schüttel-Animation für gesperrte Türen */
+    /* Kurze Schüttel-Animation für noch gesperrte Türen */
     @keyframes door-shake {
       0%, 100% { transform: translateX(0); }
       20% { transform: translateX(-5px); }
@@ -683,7 +636,7 @@
     .letter-title {
       margin: 10px 0 0;
       font-family: var(--font-serif);
-      font-size: clamp(1.75rem, 6.5vw, 2.1rem);
+      font-size: clamp(1.7rem, 6.2vw, 2.05rem);
       font-weight: 600;
       line-height: 1.15;
       color: var(--letter-ink);
@@ -709,8 +662,8 @@
     }
 
     .letter-body {
-      text-align: left;
-      font-size: 1.02rem;
+      text-align: center;
+      font-size: 1.04rem;
       line-height: 1.72;
       color: #243831;
     }
@@ -757,37 +710,60 @@
 
     /* Fußzeile */
     .calendar-footer {
-      margin-top: 28px;
+      margin-top: 26px;
       text-align: center;
       font-size: 0.8rem;
       color: var(--sage-subtle);
       letter-spacing: 0.03em;
     }
 
-    /* Größere Smartphones / Tablets / Desktop */
-    @media (min-width: 560px) {
-      .app-shell {
-        padding: 36px 24px 52px;
+    /* Tablets / Desktop */
+    @media (min-width: 520px) {
+      :root {
+        --tree-gap: 10px;
+        --door-w: 84px;
+        --radius-door: 14px;
       }
 
-      .doors-grid {
-        grid-template-columns: repeat(4, minmax(0, 1fr));
-        gap: 14px;
+      .app-shell {
+        padding: 32px 20px 50px;
+      }
+
+      .door-leaf::before {
+        inset: 6px;
+        border-radius: calc(var(--radius-door) - 6px);
+      }
+
+      .door-leaf::after {
+        right: 10px;
+        width: 5px;
+        height: 5px;
+      }
+
+      .door-interior-hint {
+        font-size: 0.62rem;
       }
     }
 
     /* Sehr schmale Smartphones (z.B. 320px) */
     @media (max-width: 350px) {
-      .doors-grid {
-        gap: 8px;
+      :root {
+        --tree-gap: 5px;
+        --radius-door: 10px;
+      }
+
+      .app-shell {
+        padding: 18px 10px 32px;
       }
 
       .door-leaf::before {
-        inset: 4px;
+        inset: 3px;
       }
 
-      .door-badge {
-        font-size: 0.56rem;
+      .door-leaf::after {
+        right: 5px;
+        width: 3px;
+        height: 3px;
       }
     }
 
@@ -818,16 +794,8 @@
 
   <main class="app-shell">
     <header class="calendar-header">
-      <div class="header-ornament" aria-hidden="true">
-        <span class="header-ornament-line"></span>
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-          <path d="M12 1.5L14.4 9.6L22.5 12L14.4 14.4L12 22.5L9.6 14.4L1.5 12L9.6 9.6L12 1.5Z"/>
-        </svg>
-        <span class="header-ornament-line header-ornament-line--right"></span>
-      </div>
-
-      <h1 id="calendar-title" class="calendar-title">Adventskalender 2026</h1>
-      <p id="calendar-subtitle" class="calendar-subtitle">24 kleine Momente bis Weihnachten</p>
+      <h1 id="calendar-title" class="calendar-title">Für dich im Advent</h1>
+      <p id="calendar-subtitle" class="calendar-subtitle">24 Guten-Morgen-Grüße voller Liebe</p>
 
       <div class="status-block">
         <p id="status-text" class="status-text" aria-live="polite"></p>
@@ -841,8 +809,13 @@
       Die Konfigurationsdatei <strong>messages.js</strong> konnte nicht geladen werden. Stelle sicher, dass sie im selben Ordner wie diese HTML-Datei liegt.
     </div>
 
-    <section aria-label="24 Adventskalender-Türchen">
-      <div id="doors-grid" class="doors-grid"></div>
+    <section class="tree-section" aria-label="24 Adventskalender-Türchen in Tannenbaum-Form">
+      <div class="tree-star" aria-hidden="true">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 1L14.55 8.75L22.5 9.2L16.35 14.15L18.45 22L12 17.55L5.55 22L7.65 14.15L1.5 9.2L9.45 8.75L12 1Z"/>
+        </svg>
+      </div>
+      <div id="doors-grid" class="doors-tree"></div>
     </section>
 
     <footer id="calendar-footer" class="calendar-footer"></footer>
@@ -865,7 +838,7 @@
         <div class="letter-divider" aria-hidden="true">
           <span class="letter-divider-line"></span>
           <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor">
-            <path d="M12 2L14.5 9.5L22 12L14.5 14.5L12 22L9.5 14.5L2 12L9.5 9.5L12 2Z"/>
+            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
           </svg>
           <span class="letter-divider-line"></span>
         </div>
@@ -887,12 +860,29 @@
       "use strict";
 
       const TOTAL_DOORS = 24;
-      // Feste, harmonisch gemischte Reihenfolge (falls shuffleDoors: true)
+
+      // Tannenbaum-Reihen (Summe = 24): obere Krone (1-2-3-4), untere Zweige (3-4-5), Stamm (2)
+      const TREE_ROWS = [
+        { count: 1, type: "crown" },
+        { count: 2, type: "crown" },
+        { count: 3, type: "crown" },
+        { count: 4, type: "crown" },
+        { count: 3, type: "tier" },
+        { count: 4, type: "bough" },
+        { count: 5, type: "bough" },
+        { count: 2, type: "trunk" }
+      ];
+
+      // Gut durchmischte, feste Reihenfolge aller 24 Zahlen zum Suchen im Tannenbaum
       const SHUFFLED_ORDER = [
-        14, 3, 21, 7, 19, 1,
-        11, 24, 5, 16, 9, 22,
-        2, 13, 18, 6, 23, 10,
-        4, 15, 20, 8, 12, 17
+        14,
+        3, 21,
+        19, 7, 11,
+        2, 16, 23, 8,
+        12, 1, 18,
+        6, 20, 9, 15,
+        22, 4, 13, 24, 5,
+        17, 10
       ];
 
       const rawConfig = window.ADVENT_CONFIG;
@@ -902,11 +892,13 @@
         year: hasConfig && Number.isInteger(Number(rawConfig.year)) ? Number(rawConfig.year) : 2026,
         title: hasConfig && typeof rawConfig.title === "string" && rawConfig.title.trim()
           ? rawConfig.title.trim()
-          : "Adventskalender 2026",
+          : "Für dich im Advent",
         subtitle: hasConfig && typeof rawConfig.subtitle === "string"
           ? rawConfig.subtitle.trim()
-          : "24 kleine Momente bis Weihnachten",
-        shuffleDoors: Boolean(hasConfig && rawConfig.shuffleDoors),
+          : "24 Guten-Morgen-Grüße voller Liebe",
+        shuffleDoors: hasConfig && typeof rawConfig.shuffleDoors === "boolean"
+          ? rawConfig.shuffleDoors
+          : true,
         doors: hasConfig && rawConfig.doors && typeof rawConfig.doors === "object" ? rawConfig.doors : {}
       };
 
@@ -991,10 +983,6 @@
         return todayStamp >= toDayStamp(config.year, 11, day);
       }
 
-      function isDoorToday(day) {
-        return todayStamp === toDayStamp(config.year, 11, day);
-      }
-
       function daysUntilDoor(day) {
         return toDayStamp(config.year, 11, day) - todayStamp;
       }
@@ -1037,7 +1025,7 @@
       titleEl.textContent = config.title;
       subtitleEl.textContent = config.subtitle;
       subtitleEl.hidden = !config.subtitle;
-      footerEl.textContent = `Frohe Adventszeit ${config.year}`;
+      footerEl.textContent = `Mit Liebe gemacht · Advent ${config.year}`;
       configWarningEl.hidden = hasConfig;
 
       // Vorschaumodus-Steuerung
@@ -1130,7 +1118,7 @@
         const normalized = (text || "").replace(/\r\n/g, "\n").trim();
         if (!normalized) {
           const p = document.createElement("p");
-          p.textContent = "Eine kleine weihnachtliche Überraschung wartet hinter diesem Türchen.";
+          p.textContent = "Guten Morgen, mein Schatz!";
           container.appendChild(p);
           return;
         }
@@ -1152,19 +1140,12 @@
         lastFocusedDoor = triggerButton || null;
 
         modalEyebrowEl.textContent = `${day}. Dezember ${config.year} · Türchen ${day}`;
-
-        if (content.title) {
-          modalTitleEl.textContent = content.title;
-          modalTitleEl.hidden = false;
-        } else {
-          modalTitleEl.textContent = `Türchen ${day}`;
-          modalTitleEl.hidden = false;
-        }
+        modalTitleEl.textContent = content.title || `Türchen ${day}`;
+        modalTitleEl.hidden = false;
 
         renderMessageParagraphs(modalBodyEl, content.message);
 
         modalBackdropEl.hidden = false;
-        // Reflow für saubere CSS-Transition erzwingen
         void modalBackdropEl.offsetWidth;
         modalBackdropEl.classList.add("is-open");
         document.body.style.overflow = "hidden";
@@ -1219,9 +1200,6 @@
           buttonEl.classList.add("is-opened");
           buttonEl.setAttribute("aria-label", `Türchen ${day}, ${day}. Dezember, bereits geöffnet – Nachricht lesen`);
 
-          const badge = buttonEl.querySelector(".door-badge");
-          if (badge) badge.remove();
-
           updateStatus();
 
           window.setTimeout(() => {
@@ -1246,7 +1224,6 @@
       function buildDoorElement(day) {
         const unlocked = isDoorUnlocked(day);
         const opened = unlocked && openedDoors.has(day);
-        const today = isDoorToday(day);
 
         const btn = document.createElement("button");
         btn.type = "button";
@@ -1265,7 +1242,6 @@
           btn.setAttribute("aria-label", `Türchen ${day}, ${day}. Dezember, bereit zum Öffnen`);
         }
 
-        if (today) btn.classList.add("is-today");
         if (day === 24) btn.classList.add("is-christmas");
 
         const frame = document.createElement("span");
@@ -1275,9 +1251,9 @@
         const interior = document.createElement("span");
         interior.className = "door-interior";
 
-        const interiorStar = createSvgElement(
-          '<path fill="currentColor" d="M12 2.5L14.2 9.8L21.5 12L14.2 14.2L12 21.5L9.8 14.2L2.5 12L9.8 9.8L12 2.5Z"/>',
-          14
+        const interiorHeart = createSvgElement(
+          '<path fill="currentColor" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>',
+          11
         );
         const interiorNum = document.createElement("span");
         interiorNum.className = "door-interior-num";
@@ -1287,7 +1263,7 @@
         interiorHint.className = "door-interior-hint";
         interiorHint.textContent = "Lesen";
 
-        interior.appendChild(interiorStar);
+        interior.appendChild(interiorHeart);
         interior.appendChild(interiorNum);
         interior.appendChild(interiorHint);
 
@@ -1301,35 +1277,16 @@
           star24.appendChild(
             createSvgElement(
               '<path fill="currentColor" d="M12 1.5L14.3 9.7L22.5 12L14.3 14.3L12 22.5L9.7 14.3L1.5 12L9.7 9.7L12 1.5Z"/>',
-              12
+              10
             )
           );
           leaf.appendChild(star24);
-        }
-
-        if (!unlocked) {
-          const lockMeta = document.createElement("span");
-          lockMeta.className = "door-meta";
-          lockMeta.appendChild(
-            createSvgElement(
-              '<path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M7 11V8a5 5 0 0 1 10 0v3M6 11h12a1 1 0 0 1 1 1v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7a1 1 0 0 1 1-1Z"/>',
-              12
-            )
-          );
-          leaf.appendChild(lockMeta);
         }
 
         const numberEl = document.createElement("span");
         numberEl.className = "door-number";
         numberEl.textContent = String(day);
         leaf.appendChild(numberEl);
-
-        if (today && !opened) {
-          const badge = document.createElement("span");
-          badge.className = "door-badge";
-          badge.textContent = "Heute";
-          leaf.appendChild(badge);
-        }
 
         frame.appendChild(interior);
         frame.appendChild(leaf);
@@ -1346,9 +1303,21 @@
           : Array.from({ length: TOTAL_DOORS }, (_, i) => i + 1);
 
         const fragment = document.createDocumentFragment();
-        order.forEach((day) => {
-          fragment.appendChild(buildDoorElement(day));
+        let cursor = 0;
+
+        TREE_ROWS.forEach((rowDef) => {
+          const rowEl = document.createElement("div");
+          rowEl.className = "tree-row";
+          if (rowDef.type === "tier") rowEl.classList.add("tree-row--tier");
+          if (rowDef.type === "trunk") rowEl.classList.add("tree-row--trunk");
+
+          for (let i = 0; i < rowDef.count && cursor < order.length; i++) {
+            rowEl.appendChild(buildDoorElement(order[cursor]));
+            cursor++;
+          }
+          fragment.appendChild(rowEl);
         });
+
         gridEl.appendChild(fragment);
       }
 
