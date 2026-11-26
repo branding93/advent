@@ -1,0 +1,55 @@
+# Adventskalender 2026
+
+Eine leichtgewichtige, smartphone-optimierte Adventskalender-App als HTML-Datei mit separater Konfigurationsdatei (`messages.js`). Sie funktioniert sowohl direkt lokal im Browser (`file://`) als auch online über GitHub Pages.
+
+## Dateien
+
+- **`index.html`** – Vollständige App (Oberfläche, Design, Animationen, Datumslogik und Nachrichten-Ansicht).
+- **`messages.js`** – Separate Konfigurationsdatei für Titel, Jahr, Reihenfolge und alle 24 Nachrichten.
+
+## Nachrichten anpassen
+
+Öffne `messages.js` in einem beliebigen Texteditor und passe `window.ADVENT_CONFIG` an:
+
+```js
+window.ADVENT_CONFIG = {
+  year: 2026,
+  title: "Adventskalender 2026",
+  subtitle: "24 kleine Momente bis Weihnachten",
+  shuffleDoors: false, // true für gemischte Reihenfolge
+  doors: {
+    1: {
+      title: "Willkommen im Dezember", // optional
+      message: "Deine Nachricht für den 1. Dezember.\n\nZweiter Absatz."
+    }
+    // ... 2 bis 24
+  }
+};
+```
+
+## Datums-Sperre & Speicherung
+
+- Jedes Türchen `N` (1–24) lässt sich ab dem **`N`. Dezember** des konfigurierten Jahres öffnen (z. B. am 5.12.2026 die Türchen 1 bis 5).
+- Vor dem 1. Dezember zeigt der Kalender einen Countdown bis zum ersten Türchen an.
+- Geöffnete Türchen werden lokal im Browser (`localStorage`) gespeichert und können jederzeit erneut gelesen werden.
+
+## Vor dem 1. Dezember testen (Vorschaumodus)
+
+Um beliebige Tage vorab zu testen, hänge einfach `?previewDate=YYYY-MM-DD` an die URL an:
+
+- `index.html?previewDate=2026-11-26` (alle Türchen noch verschlossen + Countdown)
+- `index.html?previewDate=2026-12-01` (nur Türchen 1 verfügbar)
+- `index.html?previewDate=2026-12-06` (Türchen 1–6 verfügbar, Türchen 6 als „Heute“ markiert)
+- `index.html?previewDate=2026-12-24` (alle 24 Türchen verfügbar)
+
+Im Vorschaumodus erscheint oben eine kleine Test-Leiste zum schnellen Wechseln des Datums und zum Zurücksetzen der geöffneten Test-Türchen. Der reguläre Nutzer-Speicher bleibt davon unberührt.
+
+## Auf dem Smartphone nutzen (GitHub Pages)
+
+1. Öffne im GitHub-Repository **Settings → Pages**.
+2. Wähle unter **Build and deployment → Source** die Option **Deploy from a branch**.
+3. Wähle den Branch **`main`** und den Ordner **`/ (root)`** und klicke auf **Save**.
+4. Nach etwa einer Minute ist der Kalender erreichbar unter:
+   `https://branding93.github.io/advent/`
+
+Tipp: Auf iOS (*Teilen → Zum Home-Bildschirm*) und Android (*Menü → Zum Startbildschirm hinzufügen*) lässt sich der Kalender wie eine eigene App auf dem Smartphone ablegen.
