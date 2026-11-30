@@ -20,12 +20,20 @@ window.ADVENT_CONFIG = {
   doors: {
     1: {
       title: "Guten Morgen, mein Schatz", // optional
-      message: "Deine Guten-Morgen-Nachricht für den 1. Dezember."
+      message: "Deine Guten-Morgen-Nachricht für den 1. Dezember.",
+      icon: "🎄", // optional: Weihnachts-Unicode-Icon in der Popup-Kopfzeile
+      fact: "En Colombia la Navidad empieza con el Día de las Velitas." // optional: "Dato del día" am Ende des Popups
     }
     // ... 2 bis 24
   }
 };
 ```
+
+### Tages-Icon und „Dato del día“
+
+- `icon` ist ein optionales Weihnachts-Unicode-Zeichen (z. B. `🎄`, `❄️`, `🔔`). Es erscheint im geöffneten Brief direkt vor dem Datum in der Kopfzeile.
+- `fact` ist ein optionaler spanischer Text mit 2–3 Sätzen zu Weihnachtsbräuchen in Lateinamerika (Schwerpunkt Kolumbien). Er wird im Brief ganz unten unter der Überschrift „Dato del día“ angezeigt.
+- Fehlt eines der Felder, wird einfach kein Icon bzw. kein Fakt angezeigt. Bestehende Nachrichten im String-Format funktionieren weiterhin.
 
 ## Datums-Sperre & Speicherung
 
