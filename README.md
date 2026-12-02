@@ -6,6 +6,7 @@ Eine leichtgewichtige, smartphone-optimierte Adventskalender-App in **Tannenbaum
 
 - **`index.html`** – Vollständige App (Tannenbaum-Oberfläche mit 24 gemischten Türen, Design, Animationen, Datumslogik und Briefkarten-Ansicht).
 - **`messages.js`** – Separate Konfigurationsdatei für Titel, Jahr, Reihenfolge und alle 24 Guten-Morgen-Nachrichten.
+- **`music.mp3`** – Hintergrundmusik, die bei jedem geöffneten Türchen abgespielt wird.
 
 ## Nachrichten anpassen
 
@@ -34,6 +35,10 @@ window.ADVENT_CONFIG = {
 - `icon` ist ein optionales Weihnachts-Unicode-Zeichen (z. B. `🎄`, `❄️`, `🔔`). Es erscheint im geöffneten Brief direkt vor dem Datum in der Kopfzeile.
 - `fact` ist ein optionaler spanischer Text mit 2–3 Sätzen zu Weihnachtsbräuchen in Lateinamerika (Schwerpunkt Kolumbien). Er wird im Brief ganz unten unter der Überschrift „Dato del día“ angezeigt.
 - Fehlt eines der Felder, wird einfach kein Icon bzw. kein Fakt angezeigt. Bestehende Nachrichten im String-Format funktionieren weiterhin.
+
+## Hintergrundmusik
+
+Beim Öffnen eines Türchens startet automatisch `music.mp3` im Hintergrund – bei jedem weiteren Türchen wieder von vorn. Die Datei muss im selben Ordner wie `index.html` liegen und kann jederzeit durch eine andere MP3 ersetzt werden.
 
 ## Datums-Sperre & Speicherung
 

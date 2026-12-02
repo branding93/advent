@@ -823,6 +823,7 @@
 </head>
 <body>
   <canvas id="snow-canvas" aria-hidden="true"></canvas>
+  <audio id="door-music" src="music.mp3" preload="auto"></audio>
 
   <!-- Vorschaumodus-Leiste: nur aktiv wenn ?previewDate=YYYY-MM-DD gesetzt ist -->
   <aside id="preview-bar" class="preview-bar" aria-label="Vorschaumodus">
@@ -962,6 +963,7 @@
       const gridEl = document.getElementById("doors-grid");
       const footerEl = document.getElementById("calendar-footer");
       const toastEl = document.getElementById("toast");
+      const doorMusicEl = document.getElementById("door-music");
 
       const previewBarEl = document.getElementById("preview-bar");
       const previewLabelEl = document.getElementById("preview-label");
@@ -1125,6 +1127,22 @@
         }, 2600);
       }
 
+      // Hintergrundmusik bei jedem Öffnen eines Türchens von vorn abspielen
+      function playDoorMusic() {
+        if (!doorMusicEl) return;
+        try {
+          doorMusicEl.currentTime = 0;
+        } catch (_err) {
+          // Ignorieren, solange die Audiodatei noch nicht geladen ist
+        }
+        const playback = doorMusicEl.play();
+        if (playback && typeof playback.catch === "function") {
+          playback.catch(() => {
+            // Autoplay-Richtlinien des Browsers blockieren die Wiedergabe – dann still bleiben
+          });
+        }
+      }
+
       function updateStatus() {
         const openedCount = openedDoors.size;
 
@@ -1255,6 +1273,7 @@
         }
 
         const alreadyOpened = openedDoors.has(day);
+        playDoorMusic();
         if (!alreadyOpened) {
           openedDoors.add(day);
           saveOpenedDoors(openedDoors);
