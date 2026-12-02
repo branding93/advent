@@ -823,7 +823,7 @@
 </head>
 <body>
   <canvas id="snow-canvas" aria-hidden="true"></canvas>
-  <audio id="door-music" src="music.mp3" preload="auto"></audio>
+  <audio id="door-music" src="music.mp3" preload="auto" loop></audio>
 
   <!-- Vorschaumodus-Leiste: nur aktiv wenn ?previewDate=YYYY-MM-DD gesetzt ist -->
   <aside id="preview-bar" class="preview-bar" aria-label="Vorschaumodus">
@@ -1143,6 +1143,17 @@
         }
       }
 
+      // Musik stoppen, sobald das Popup geschlossen wird
+      function stopDoorMusic() {
+        if (!doorMusicEl) return;
+        doorMusicEl.pause();
+        try {
+          doorMusicEl.currentTime = 0;
+        } catch (_err) {
+          // Ignorieren, solange die Audiodatei noch nicht geladen ist
+        }
+      }
+
       function updateStatus() {
         const openedCount = openedDoors.size;
 
@@ -1234,6 +1245,7 @@
 
       function closeLetterModal() {
         if (!modalBackdropEl.classList.contains("is-open")) return;
+        stopDoorMusic();
         modalBackdropEl.classList.remove("is-open");
         document.body.style.overflow = "";
 

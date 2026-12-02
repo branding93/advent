@@ -38,7 +38,7 @@ window.ADVENT_CONFIG = {
 
 ## Hintergrundmusik
 
-Beim Öffnen eines Türchens startet automatisch `music.mp3` im Hintergrund – bei jedem weiteren Türchen wieder von vorn. Die Datei muss im selben Ordner wie `index.html` liegen und kann jederzeit durch eine andere MP3 ersetzt werden.
+Beim Öffnen eines Türchens startet automatisch `music.mp3` im Hintergrund – bei jedem weiteren Türchen wieder von vorn. Die Musik läuft in Schleife und nur so lange, wie das Popup geöffnet ist; beim Schließen wird sie gestoppt. Die Datei muss im selben Ordner wie `index.html` liegen und kann jederzeit durch eine andere MP3 ersetzt werden.
 
 ## Datums-Sperre & Speicherung
 
