@@ -118,17 +118,17 @@ window.ADVENT_CONFIG = {
         "En Perú, el 24 de diciembre se realiza el Santuranticuy, la «venta de santos», en la Plaza Mayor del Cusco. Artesanos de todo el país llevan figuras religiosas, nacimientos y artesanías. La feria es Patrimonio Cultural de la Nación desde 2009."
     },
     13: {
-      title: "Guten Morgen, Seelenmensch",
+      title: "Guten Morgen, tuta rica",
       message:
-        "Guten Morgen! Falls dich heute jemand fragt, wer hier der wunderbarste Mensch im Raum ist: Du bist es. Immer.\n\nGutschein: Fußmassage!",
+        "Guten Morgen! Falls dich heute jemand fragt, wer hier der wunderbarste Mensch im Raum ist: Du bist es. Immer. Danke, dass es dich gibt 🐰\n\nGutschein: Fußmassage!",
       icon: "🍬",
       fact:
         "En Chile, a Santa Claus se lo conoce como el Viejito Pascuero. El nombre viene de llamar «Pascua» a la Navidad y se popularizó a comienzos del siglo XX. Las familias esperan su llegada la medianoche del 24 de diciembre y abren los regalos juntos."
     },
     14: {
-      title: "Guten Morgen, meine Liebe",
+      title: "Guten Morgen, mein Ein und Alles",
       message:
-        "Guten Morgen, mein Schatz. Dein Lachen ist mein liebstes Geräusch – ich hoffe, du hast heute ganz viele Gründe zum Lächeln.\n\nGutschein: Crêpes auf dem Weihnachtsmarkt!",
+        "Guten Morgen, mein Schatz. Dein Lachen ist das schönste Geräusch der Welt – ich hoffe, du hast heute ganz viele Gründe zum Lächeln. Te amo 😊\n\nGutschein: Crêpes auf dem Weihnachtsmarkt!",
       icon: "🧸",
       fact:
         "La lechona tolimense y los tamales son parte de la mesa navideña en Colombia. La lechona es cerdo relleno de arroz, arvejas y especias, cocinado lentamente. Cada región tiene su propio sabor: en el Pacífico, por ejemplo, brilla el manjar blanco."
