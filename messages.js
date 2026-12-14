@@ -134,23 +134,23 @@ window.ADVENT_CONFIG = {
         "La lechona tolimense y los tamales son parte de la mesa navideña en Colombia. La lechona es cerdo relleno de arroz, arvejas y especias, cocinado lentamente. Cada región tiene su propio sabor: en el Pacífico, por ejemplo, brilla el manjar blanco."
     },
     15: {
-      title: "Guten Morgen, Herzensmensch",
+      title: "Guten Morgen, pipa del cielo",
       message:
-        "Guten Morgen! Heute wird ein richtig schöner Tag mit Metalchorprobe heute Abend :)\n\nGutschein: Rückenmassage!",
+        "Guten Morgen! Heute wird ein richtig schöner Tag mit Metalchorprobe heute Abend :) Das wird klasse werden!\n\nGutschein: Rückenmassage!",
       icon: "🕊️",
       fact:
         "El canelazo es una bebida caliente de aguardiente, canela y panela que acompaña las noches frías de diciembre en Colombia. Se sirve en novenas y reuniones de Nochebuena, sobre todo en los Andes. Su aroma se ha vuelto tan navideño como los villancicos."
     },
     16: {
-      title: "Guten Morgen, mein Stern",
+      title: "Guten Morgen, mein Honigkuchenschnittchen",
       message:
-        "Guten Morgen, meine wundervolle Frau. Danke für all die kleinen Dinge, die du jeden Tag tust – ich sehe sie und ich liebe dich dafür.\n\nGutschein: Brettspiel deiner Wahl spielen!",
+        "Guten Morgen, meine wundervolle tuta del cielo. Danke für all die kleinen Dinge, die du jeden Tag tust – ich sehe sie und ich liebe dich dafür.\n\nGutschein: Brettspiel deiner Wahl spielen!",
       icon: "🌙",
       fact:
         "En Colombia, la Navidad se extiende hasta el 6 de enero, Día de los Reyes Magos. En muchas ciudades hay cabalgatas con Melchor, Gaspar y Baltasar. Ese día marca el final de la temporada y se recogen los adornos."
     },
     17: {
-      title: "Guten Morgen, mein Schatz",
+      title: "Guten Morgen, mein Goldschatz",
       message:
         "Guten Morgen! In einer Woche ist Weihnachten, und mein größter Wunsch ist längst erfüllt: Hand in Hand mit dir durchs Leben zu gehen.\n\nGutschein: Schokolade aus Kolumbien!",
       icon: "💫",
@@ -160,7 +160,7 @@ window.ADVENT_CONFIG = {
     18: {
       title: "Guten Morgen, meine Liebste",
       message:
-        "Guten Morgen! Ich wollte dir heute einfach nur sagen: Du machst mich jeden Tag ein bisschen glücklicher. Ich bin so stolz auf dich.\n\nGutschein: Kuss der wahren Liebe!",
+        "Guten Morgen! Ich wollte dir heute einfach nur sagen: Du machst mich jeden Tag ein bisschen glücklicher. Ich bin so stolz auf dich. So glücklich, dass ich dich habe!\n\nGutschein: Kuss der wahren Liebe!",
       icon: "🎀",
       fact:
         "En Colombia, el villancico «Mi burrito sabanero» se canta en novenas y parrandas. Su ritmo alegre lo ha convertido en uno de los favoritos de la Navidad latinoamericana. Junto a «Los peces en el río», anima las reuniones familiares."
@@ -168,15 +168,15 @@ window.ADVENT_CONFIG = {
     19: {
       title: "Guten Morgen, mein Herz",
       message:
-        "Guten Morgen, mein Schatz. Ich freue mich so sehr darauf dich heute im wunderschönen Hochzeits-Outfit sehen zu können.\n\nGutschein: Fußmassage auf der Hochzeit!",
+        "Guten Morgen, mein Schatz. Ich freue mich so sehr darauf dich heute im wunderschönen Hochzeits-Outfit sehen zu können. Du wirst sooo schön aussehen!\n\nGutschein: Fußmassage auf der Hochzeit!",
       icon: "💝",
       fact:
         "El arrullo al Niño Dios es una de las escenas más tiernas de la Nochebuena colombiana. La familia se reúne alrededor del pesebre y canta mientras mece la figura. Representa el cuidado y la protección que se le da al recién nacido."
     },
     20: {
-      title: "Guten Morgen, du Wunderbare",
+      title: "Guten Morgen, mein Engelchen",
       message:
-        "Guten Morgen! Ein Kuss für deine Stirn, ein Lächeln für deinen Tag und mein ganzes Herz – für immer für dich.\n\nGutschein: Fußmassage!",
+        "Guten Morgen! Ein Kuss für deine Stirn, ein Lächeln für deinen Tag und mein ganzes Herz – für immer für dich. Te amo!\n\nGutschein: Eine Ganzkörper-Umarmung!",
       icon: "🍪",
       fact:
         "En Guatemala, la Nochebuena se celebra con tamales y ponche de frutas. Las posadas y los nacimientos llenan las calles de luces y villancicos. El tamal, envuelto en hojas de plátano, es el símbolo de la cena familiar."
@@ -184,13 +184,13 @@ window.ADVENT_CONFIG = {
     21: {
       title: "Guten Morgen am kürzesten Tag",
       message:
-        "Guten Morgen, meine Liebe. Heute ist der kürzeste Tag des Jahres – aber du bringst sowieso an jedem einzelnen Tag Licht in mein Leben.\n\nGutschein: Brettspiel deiner Wahl spielen!",
+        "Guten Morgen, meine Liebe. Heute ist der kürzeste Tag des Jahres – aber du bringst sowieso an jedem einzelnen Tag Licht in mein Leben. Mi todo!\n\nGutschein: Brettspiel deiner Wahl spielen!",
       icon: "🌠",
       fact:
         "El 21 de diciembre es el solsticio de invierno en el hemisferio norte, el día más corto del año. En Colombia, aunque diciembre es cálido en muchas regiones, la Navidad se celebra con luces y canciones. En los Andes, el frío invita a tomar canelazo."
     },
     22: {
-      title: "Guten Morgen, mein Ruhepol",
+      title: "Guten Morgen, meine pipa rica del cielo",
       message:
         "Guten Morgen, mein Schatz. Atme heute tief durch und lass die Vorweihnachtsruhe einziehen. Ich freue mich jetzt schon auf heute Abend mit dir.\n\nGutschein: Rückenmassage!",
       icon: "🛷",
